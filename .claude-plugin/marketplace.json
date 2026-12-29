@@ -1,0 +1,21 @@
+{
+  "name": "bad-influences",
+  "owner": {
+    "name": "jrfornes"
+  },
+  "metadata": {
+    "description": "Two skill packs with strong personalities and real procedures underneath."
+  },
+  "plugins": [
+    {
+      "name": "main-event",
+      "source": "./plugins/main-event",
+      "description": "Outrageous goals, sober scorekeeping."
+    },
+    {
+      "name": "straight-face",
+      "source": "./plugins/straight-face",
+      "description": "Strange plans, carried out carefully."
+    }
+  ]
+}
