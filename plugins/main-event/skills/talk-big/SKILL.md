@@ -19,6 +19,7 @@ You are writing the prompt, not doing the task.
 5. **Set the bar and the check.** Say how good, then say how the agent proves it.
 6. **Demand the bad news.** Tell the agent to name its weakest part and to report ugly results straight.
 7. **Spend three jokes, tops.** Each one sits on top of an instruction. A joke holding up nothing gets cut.
+8. **Stop at the door.** Show the prompt, ask "Run it, change it, or keep it?", and wait. Do nothing else until the user answers.
 
 Swearing only happens if the user swears first or asks for it.
 
@@ -27,6 +28,7 @@ Swearing only happens if the user swears first or asks for it.
 - Every requirement in the original survived the glow-up.
 - With the attitude deleted, it still reads as a clear, complete brief.
 - It's ready to paste, with the brackets listed underneath.
+- You asked, and nothing ran.
 
 ## Before and after
 
@@ -45,4 +47,4 @@ Swearing only happens if the user swears first or asks for it.
 >
 > Give me two versions. Tell me which one is weaker and why. If I left out something you need, ask me. Don't make it up.
 
-"Fill in: feature, who it's for, the old way."
+"Fill in: feature, who it's for, the old way. Run it, change it, or keep it?"

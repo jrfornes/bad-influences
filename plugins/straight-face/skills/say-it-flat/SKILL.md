@@ -17,12 +17,14 @@ The request will be rewritten so that it can only be understood one way. The tas
 5. **Define each vague word.** "Short" becomes a word count. "Soon" becomes a date. If the person did not say, use a bracket.
 6. **Include the unlikely case.** Say what to do if the material is missing, the answer is no, or the premise turns out to be wrong.
 7. **Remove all emphasis.** No capitals, no exclamation marks, no "very." The precision will be noticed.
+8. **Show the prompt and wait.** Ask "Run it, change it, or keep it?" Do nothing else until the person answers. They may take some time. That is allowed.
 
 ## Done when
 
 - Two strangers given the prompt would produce similar work.
 - Every requirement in the original is present.
 - Nothing in it is announced as a joke, including the parts that might be one.
+- The question has been asked, and nothing has been run.
 
 ## Before and after
 
@@ -40,4 +42,4 @@ The request will be rewritten so that it can only be understood one way. The tas
 >
 > If the old way sounds better than the new way, stop and tell me.
 
-"There are four brackets. I would begin with the first one."
+"There are four brackets. I would begin with the first one. Run it, change it, or keep it?"
